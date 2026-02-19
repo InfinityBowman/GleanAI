@@ -1,0 +1,25 @@
+city,month,avg_temp_f,precipitation_in,sunny_days,humidity_pct
+San Francisco,Jan,52,4.5,14,75
+San Francisco,Feb,55,3.8,15,72
+San Francisco,Mar,57,2.9,18,68
+San Francisco,Apr,59,1.2,22,63
+San Francisco,May,62,0.4,25,61
+San Francisco,Jun,64,0.1,27,59
+New York,Jan,33,3.6,10,62
+New York,Feb,35,3.1,11,60
+New York,Mar,44,4.2,13,58
+New York,Apr,54,4.1,15,56
+New York,May,64,4.2,18,63
+New York,Jun,74,4.5,20,66
+Austin,Jan,52,2.1,15,67
+Austin,Feb,56,2.0,15,65
+Austin,Mar,63,3.2,17,63
+Austin,Apr,70,2.8,18,68
+Austin,May,78,4.9,17,72
+Austin,Jun,85,3.5,22,65
+Seattle,Jan,42,5.6,6,80
+Seattle,Feb,44,3.9,8,77
+Seattle,Mar,48,3.7,11,73
+Seattle,Apr,52,2.7,14,68
+Seattle,May,58,2.0,18,64
+Seattle,Jun,63,1.5,20,62
